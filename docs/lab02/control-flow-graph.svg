@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="785" viewBox="0 0 1030 785">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="1030" height="785" rx="16" fill="#ffffff"/>
+<text x="28" y="36" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#0f172a">Control Flow Graph · DVD Rental</text>
+<g fill="none" stroke="#334155" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)">
+<path d="M500 103 V137"/><path d="M400 180 H310"/><path d="M185 152 V118 H450 V158"/>
+<path d="M500 223 V257"/><path d="M600 300 H720"/><path d="M500 343 V382"/>
+<path d="M930 300 H985 V495 H560 V539"/>
+<path d="M400 425 H290"/><path d="M185 450 V565 H400"/><path d="M500 468 V522"/>
+<path d="M600 565 H720"/><path d="M930 565 H985 V700 H610"/><path d="M500 608 V675"/>
+</g>
+<g fill="#e0f2fe" stroke="#0369a1" stroke-width="2">
+<rect x="375" y="53" width="250" height="50" rx="12"/><rect x="60" y="152" width="250" height="56" rx="9"/>
+<rect x="720" y="275" width="210" height="50" rx="9"/><rect x="80" y="400" width="210" height="50" rx="9"/>
+<rect x="720" y="540" width="210" height="50" rx="9"/><rect x="390" y="675" width="220" height="50" rx="12"/>
+</g>
+<g fill="#fef3c7" stroke="#b45309" stroke-width="2">
+<path d="M500 137 L600 180 L500 223 L400 180 Z"/><path d="M500 257 L600 300 L500 343 L400 300 Z"/>
+<path d="M500 382 L600 425 L500 468 L400 425 Z"/><path d="M500 522 L600 565 L500 608 L400 565 Z"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="500" y="74">1 · total = 0</text><text x="500" y="94">i = 0</text>
+<text x="500" y="185">2 · i &lt; length?</text>
+<text x="185" y="175">3 · total += price[i]</text><text x="185" y="195">i++</text>
+<text x="500" y="305">4 · length &gt; 10?</text>
+<text x="825" y="306">5 · total *= 0.8</text>
+<text x="500" y="430">6 · length &gt; 5?</text>
+<text x="185" y="431">7 · total *= 0.9</text>
+<text x="500" y="570">8 · isPremium?</text>
+<text x="825" y="571">9 · total *= 0.9</text>
+<text x="500" y="706">10 · return total</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#475569">
+<text x="352" y="170">T</text><text x="512" y="243">F</text><text x="650" y="289">T</text><text x="512" y="366">F</text>
+<text x="339" y="415">T</text><text x="512" y="496">F</text><text x="650" y="554">T</text><text x="512" y="647">F</text>
+</g>
+<text x="28" y="758" font-family="Arial,sans-serif" font-size="15" fill="#475569">T = True · F = False · length = dvds.length · N = 10 · E = 13 · V(G) = 5</text>
+</svg>
